@@ -19,8 +19,8 @@
   color-scheme: light;
 }
 
-/* Dark theme: only when the visitor picks it with the toggle (stored in localStorage and
-   applied as <html data-theme="dark"> before first paint). Light is always the default. */
+/* Dark theme: follows the visitor's system preference by default, unless they pick a theme
+   with the toggle (stored in localStorage). Applied as <html data-theme="dark"> before first paint. */
 :root[data-theme="dark"] {
   --bg: #15171a;
   --text: #e6e6e6;
